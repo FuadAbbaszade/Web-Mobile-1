@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website home page for Fuad Abbaszada with Bootstrap">
+  <meta name="author" content="Fuad Abbaszada">
+  <title>Home (Bootstrap) — Fuad Abbaszada</title>
+  <link rel="icon" href="https://img.icons8.com/material-two-tone/48/globe.png">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+    .hero-section {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .profile-img-bootstrap {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 5px solid #667eea;
+      transition: all 0.3s ease;
+    }
+    .profile-img-bootstrap:hover {
+      transform: scale(1.1) rotate(5deg);
+      border-color: #764ba2;
+    }
+  </style>
+</head>
+<body>
+  <!-- Bootstrap Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Fuad Abbaszada</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index-bootstrap.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="education.html">Education</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="schedule.html">Schedule</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content with Bootstrap Grid -->
+  <div class="container my-5">
+    <!-- Hero Section -->
+    <div class="row hero-section p-5 mb-4">
+      <div class="col-lg-8">
+        <h1 class="display-4 fw-bold text-primary">Welcome — I'm Fuad Abbaszada</h1>
+        <p class="lead">IT Student | AI/ML Enthusiast | Creative Developer</p>
+        <hr class="my-4">
+        <p class="fs-5">
+          I study IT at ADA University. I'm passionate about AI/ML, model training, and creative projects.
+          On this site, you can find my education background, weekly schedule, and ways to contact me.
+        </p>
+        <a class="btn btn-primary btn-lg me-2" href="contact.html" role="button">Get in Touch</a>
+        <a class="btn btn-outline-secondary btn-lg" href="https://github.com/FuadAbbaszade" target="_blank" role="button">GitHub</a>
+      </div>
+      <div class="col-lg-4 text-center">
+        <img src="images/photo_2025-09-27_20-08-14.jpg" alt="Fuad Abbaszada" class="profile-img-bootstrap">
+      </div>
+    </div>
+
+    <!-- Cards Row -->
+    <div class="row g-4 mb-4">
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body bg-primary text-white">
+            <h5 class="card-title">🤖 AI & Machine Learning</h5>
+            <p class="card-text">Training ML models and exploring cutting-edge AI technologies.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body bg-success text-white">
+            <h5 class="card-title">🎮 Gaming</h5>
+            <p class="card-text">Passionate gamer enjoying various video games in my free time.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body bg-info text-white">
+            <h5 class="card-title">👥 Social Life</h5>
+            <p class="card-text">Love hanging out with friends and building connections.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Things I Enjoy Section -->
+    <div class="row">
+      <div class="col-lg-6 mb-4">
+        <div class="card shadow">
+          <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">Things I Enjoy</h3>
+          </div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">✓ Training ML models</li>
+            <li class="list-group-item">✓ Playing video games</li>
+            <li class="list-group-item">✓ Hanging out with friends</li>
+            <li class="list-group-item">✓ Design and creativity</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Hobby Section -->
+      <div class="col-lg-6 mb-4">
+        <div class="card shadow">
+          <img src="images/football.jpeg" class="card-img-top" alt="Football hobby">
+          <div class="card-body">
+            <h5 class="card-title">My Hobby</h5>
+            <p class="card-text">I also enjoy design and creativity. Football is one of my favorite activities!</p>
+            <a href="gallery.html" class="btn btn-primary">View Gallery</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Alert Box -->
+    <div class="alert alert-info d-flex align-items-center" role="alert">
+      <svg class="bi flex-shrink-0 me-2" width="24" height="24" role="img" aria-label="Info:">
+        <use xlink:href="#info-fill"/>
+      </svg>
+      <div>
+        This is the Bootstrap version of my homepage. Compare it with the <a href="index.html" class="alert-link">custom CSS version</a> to see the differences!
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap Footer -->
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p class="mb-0">&copy; 2025 Fuad Abbaszada | Built with Bootstrap 5</p>
+      <p class="mb-0">
+        <a href="index.html" class="text-white text-decoration-none">View Custom CSS Version</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,54 +1,72 @@
 <!DOCTYPE html>
-</nav>
-</header>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Questionnaire for Fuad Abbaszada">
+  <meta name="author" content="Fuad Abbaszada">
+  <title>Questionnaire — Fuad Abbaszada</title>
+  <link rel="icon" href="https://img.icons8.com/material-two-tone/48/globe.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Questionnaire</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="education.html">Education</a> |
+      <a href="schedule.html">Weekly Schedule</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="contact.html">Contact Me</a> |
+      <a href="questionnaire.html" class="active">Questionnaire</a>
+    </nav>
+  </header>
 
+  <main>
+    <section>
+      <h2>Tell Me About Your Preferences</h2>
+      <form action="mailto:fuadabbaszade600@gmail.com" method="POST" enctype="text/plain">
+        <p>
+          <label for="qname">Name:</label><br>
+          <input type="text" id="qname" name="Name" required>
+        </p>
+        <p>
+          <label for="qemail">Email:</label><br>
+          <input type="email" id="qemail" name="Email" required>
+        </p>
+        <p>
+          <strong>Do you like AI/ML?</strong><br>
+          <label><input type="radio" name="LikeAI" value="Yes" checked> Yes</label>
+          <label><input type="radio" name="LikeAI" value="No"> No</label>
+        </p>
+        <p>
+          <strong>Which topics interest you? (Select all that apply)</strong><br>
+          <label><input type="checkbox" name="Interest-Programming" value="Yes"> Programming</label><br>
+          <label><input type="checkbox" name="Interest-Design" value="Yes"> Design</label><br>
+          <label><input type="checkbox" name="Interest-Data" value="Yes"> Data</label>
+        </p>
+        <p>
+          <label for="experience">Rate your experience (1–5):</label><br>
+          <select id="experience" name="Experience">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+          </select>
+        </p>
+        <p>
+          <label for="feedback">Additional feedback:</label><br>
+          <textarea id="feedback" name="Feedback" rows="5"></textarea>
+        </p>
+        <p><button type="submit">Send Questionnaire</button></p>
+      </form>
+    </section>
+  </main>
 
-<main>
-<section>
-<h2>Tell Me About Your Preferences</h2>
-<form action="mailto:fuadabbaszade600@gmail.com" method="POST" enctype="text/plain">
-<p>
-<label for="qname">Name:</label><br>
-<input type="text" id="qname" name="Name" required>
-</p>
-<p>
-<label for="qemail">Email:</label><br>
-<input type="email" id="qemail" name="Email" required>
-</p>
-<p>
-Do you like AI/ML?
-<label><input type="radio" name="LikeAI" value="Yes" checked> Yes</label>
-<label><input type="radio" name="LikeAI" value="No"> No</label>
-</p>
-<p>
-Which topics interest you? (Select all that apply)<br>
-<label><input type="checkbox" name="Interest-Programming" value="Yes"> Programming</label><br>
-<label><input type="checkbox" name="Interest-Design" value="Yes"> Design</label><br>
-<label><input type="checkbox" name="Interest-Data" value="Yes"> Data</label>
-</p>
-<p>
-Rate your experience (1–5):
-<select name="Experience">
-<option>1</option>
-<option>2</option>
-<option>3</option>
-<option>4</option>
-<option>5</option>
-</select>
-</p>
-<p>
-<label for="feedback">Additional feedback:</label><br>
-<textarea id="feedback" name="Feedback" rows="5" cols="40"></textarea>
-</p>
-<p><button type="submit">Send Questionnaire</button></p>
-</form>
-</section>
-</main>
-
-
-<footer>
-<p><a href="index.html">&larr; Back to Home</a></p>
-<p>&copy; 2025 Fuad Abbaszada</p>
-</footer>
+  <footer>
+    <p><a href="index.html">← Back to Home</a></p>
+    <p>&copy; 2025 Fuad Abbaszada</p>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Schedule (Float Layout) — Fuad Abbaszada</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="layout-float.css">
+</head>
+<body>
+  <header>
+    <h1>Weekly Schedule - Float + Position Layout</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="education.html">Education</a> |
+      <a href="schedule.html">Weekly Schedule</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="contact.html">Contact Me</a> |
+      <a href="questionnaire.html">Questionnaire</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>My Timetable (Float Layout)</h2>
+      <p style="background: #fff3cd; padding: 1rem; border-radius: 5px; border-left: 4px solid #ffc107;">
+        <strong>Layout Technique:</strong> This page uses Float and Position properties for layout.
+      </p>
+
+      <div class="schedule-float-container">
+        <div class="time-column">
+          <div class="time-header">Time</div>
+          <div class="time-slot">08:00–10:00</div>
+          <div class="time-slot">10:00–12:00</div>
+          <div class="time-slot">13:00–15:00</div>
+          <div class="time-slot">19:00–21:00</div>
+        </div>
+
+        <div class="day-column">
+          <div class="day-header">Monday</div>
+          <div class="activity">Model training</div>
+          <div class="activity">Class / coursework</div>
+          <div class="activity">Dataset prep & experiments</div>
+          <div class="activity">Video games</div>
+        </div>
+
+        <div class="day-column">
+          <div class="day-header">Tuesday</div>
+          <div class="activity">Model training</div>
+          <div class="activity">Class / coursework</div>
+          <div class="activity">Team meeting / study group</div>
+          <div class="activity">Video games</div>
+        </div>
+
+        <div class="day-column">
+          <div class="day-header">Wednesday</div>
+          <div class="activity">Model training</div>
+          <div class="activity">Class / coursework</div>
+          <div class="activity">Reading papers</div>
+          <div class="activity">Video games</div>
+        </div>
+
+        <div class="day-column">
+          <div class="day-header">Thursday</div>
+          <div class="activity">Study & reading</div>
+          <div class="activity">Project work</div>
+          <div class="activity">Fine-tuning & evaluation</div>
+          <div class="activity">Friends</div>
+        </div>
+
+        <div class="day-column">
+          <div class="day-header">Friday</div>
+          <div class="activity">Review notes</div>
+          <div class="activity">Lab / practice</div>
+          <div class="activity">Writeups & cleanup</div>
+          <div class="activity">Video games</div>
+        </div>
+
+        <div class="day-column">
+          <div class="day-header">Weekend</div>
+          <div class="activity weekend-activity">Hang out with friends / rest</div>
+        </div>
+
+        <div style="clear: both;"></div>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <p><strong>Try other layouts:</strong></p>
+        <a href="schedule-flexbox.html" style="color: #667eea; margin: 0 1rem;">Flexbox Version</a> |
+        <a href="schedule-grid.html" style="color: #667eea; margin: 0 1rem;">Grid Version</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">← Back to Home</a></p>
+    <p>&copy; 2025 Fuad Abbaszada</p>
+  </footer>
+</body>
+</html>

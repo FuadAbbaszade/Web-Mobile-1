@@ -1,70 +1,79 @@
 <!DOCTYPE html>
-<nav>
-<a href="index.html">Home</a> |
-<a href="education.html">Education</a> |
-<a href="schedule.html">Weekly Schedule</a> |
-<a href="contact.html">Contact Me</a> |
-<a href="questionnaire.html">Questionnaire</a>
-</nav>
-</header>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Fuad Abbaszada">
+  <meta name="author" content="Fuad Abbaszada">
+  <title>Contact Me — Fuad Abbaszada</title>
+  <link rel="icon" href="https://img.icons8.com/material-two-tone/48/globe.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Contact Me</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="education.html">Education</a> |
+      <a href="schedule.html">Weekly Schedule</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="contact.html" class="active">Contact Me</a> |
+      <a href="questionnaire.html">Questionnaire</a>
+    </nav>
+  </header>
 
+  <main>
+    <section>
+      <h2>Send a Message</h2>
+      <form action="mailto:fuadabbaszade600@gmail.com" method="POST" enctype="text/plain">
+        <p>
+          <label for="name">Full Name:</label><br>
+          <input type="text" id="name" name="Name" required>
+        </p>
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="Email" required>
+        </p>
+        <p>
+          <label for="subject">Subject:</label><br>
+          <input type="text" id="subject" name="Subject">
+        </p>
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="Message" rows="5" required></textarea>
+        </p>
 
-<main>
-<section>
-<h2>Send a Message</h2>
-<!-- Use your email in the mailto action if desired -->
-<form action="mailto:fuadabbaszade600@gmail.com" method="POST" enctype="text/plain">
-<p>
-<label for="name">Full Name:</label><br>
-<input type="text" id="name" name="Name" required>
-</p>
-<p>
-<label for="email">Email:</label><br>
-<input type="email" id="email" name="Email" required>
-</p>
-<p>
-<label for="subject">Subject:</label><br>
-<input type="text" id="subject" name="Subject">
-</p>
-<p>
-<label for="message">Message:</label><br>
-<textarea id="message" name="Message" rows="5" cols="40" required></textarea>
-</p>
+        <h3>Optional Details</h3>
+        <p>
+          <strong>Preferred Contact:</strong><br>
+          <label><input type="radio" name="PreferredContact" value="Email" checked> Email</label>
+          <label><input type="radio" name="PreferredContact" value="Phone"> Phone</label>
+        </p>
+        <p>
+          <strong>Topics of Interest:</strong><br>
+          <label><input type="checkbox" name="Topic-ML" value="Yes"> Machine Learning</label><br>
+          <label><input type="checkbox" name="Topic-Data" value="Yes"> Data Analysis</label><br>
+          <label><input type="checkbox" name="Topic-3D" value="Yes"> 3D/Design</label>
+        </p>
+        <p>
+          <label for="country">Country:</label><br>
+          <select id="country" name="Country">
+            <option value="Azerbaijan">Azerbaijan</option>
+            <option value="Turkey">Turkey</option>
+            <option value="USA">USA</option>
+            <option value="Other">Other</option>
+          </select>
+        </p>
 
+        <p><button type="submit">Submit</button></p>
+      </form>
+      <p><em>Note:</em> Using <code>mailto:</code> opens your default email app; some browsers may block it. Submissions are sent as plain text.</p>
+    </section>
+  </main>
 
-<h3>Optional Details</h3>
-<p>
-Preferred Contact:
-<label><input type="radio" name="PreferredContact" value="Email" checked> Email</label>
-<label><input type="radio" name="PreferredContact" value="Phone"> Phone</label>
-</p>
-<p>
-Topics of Interest:<br>
-<label><input type="checkbox" name="Topic-ML" value="Yes"> Machine Learning</label><br>
-<label><input type="checkbox" name="Topic-Data" value="Yes"> Data Analysis</label><br>
-<label><input type="checkbox" name="Topic-3D" value="Yes"> 3D/Design</label>
-</p>
-<p>
-Country:
-<select name="Country">
-<option value="Azerbaijan">Azerbaijan</option>
-<option value="Turkey">Turkey</option>
-<option value="USA">USA</option>
-<option value="Other">Other</option>
-</select>
-</p>
-
-
-<p><button type="submit">Submit</button></p>
-</form>
-<p><em>Note:</em> Using <code>mailto:</code> opens your default email app; some browsers may block it. Submissions are sent as plain text.</p>
-</section>
-</main>
-
-
-<footer>
-<p><a href="index.html">&larr; Back to Home</a></p>
-<p>&copy; 2025 Fuad Abbaszada</p>
-</footer>
+  <footer>
+    <p><a href="index.html">← Back to Home</a></p>
+    <p>&copy; 2025 Fuad Abbaszada</p>
+  </footer>
 </body>
 </html>

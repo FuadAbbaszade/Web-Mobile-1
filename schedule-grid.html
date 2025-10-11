@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Schedule (Grid Layout) — Fuad Abbaszada</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="layout-grid.css">
+</head>
+<body>
+  <header>
+    <h1>Weekly Schedule - Grid Layout</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="education.html">Education</a> |
+      <a href="schedule.html">Weekly Schedule</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="contact.html">Contact Me</a> |
+      <a href="questionnaire.html">Questionnaire</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>My Timetable (CSS Grid Layout)</h2>
+      <p style="background: #d4edda; padding: 1rem; border-radius: 5px; border-left: 4px solid #28a745;">
+        <strong>Layout Technique:</strong> This page uses CSS Grid for precise 2D layout control.
+      </p>
+
+      <div class="schedule-grid-container">
+        <div class="grid-header">Time</div>
+        <div class="grid-header">Monday</div>
+        <div class="grid-header">Tuesday</div>
+        <div class="grid-header">Wednesday</div>
+        <div class="grid-header">Thursday</div>
+        <div class="grid-header">Friday</div>
+        <div class="grid-header">Weekend</div>
+
+        <div class="grid-time">08:00–10:00</div>
+        <div class="grid-cell">Model training</div>
+        <div class="grid-cell">Model training</div>
+        <div class="grid-cell">Model training</div>
+        <div class="grid-cell">Study & reading</div>
+        <div class="grid-cell">Review notes</div>
+        <div class="grid-cell weekend-grid">Hang out with friends / rest</div>
+
+        <div class="grid-time">10:00–12:00</div>
+        <div class="grid-cell">Class / coursework</div>
+        <div class="grid-cell">Class / coursework</div>
+        <div class="grid-cell">Class / coursework</div>
+        <div class="grid-cell">Project work</div>
+        <div class="grid-cell">Lab / practice</div>
+        <div class="grid-cell-empty"></div>
+
+        <div class="grid-time">13:00–15:00</div>
+        <div class="grid-cell">Dataset prep & experiments</div>
+        <div class="grid-cell">Team meeting / study group</div>
+        <div class="grid-cell">Reading papers</div>
+        <div class="grid-cell">Fine-tuning & evaluation</div>
+        <div class="grid-cell">Writeups & cleanup</div>
+        <div class="grid-cell-empty"></div>
+
+        <div class="grid-time">19:00–21:00</div>
+        <div class="grid-cell">Video games</div>
+        <div class="grid-cell">Video games</div>
+        <div class="grid-cell">Video games</div>
+        <div class="grid-cell">Friends</div>
+        <div class="grid-cell">Video games</div>
+        <div class="grid-cell-empty"></div>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <p><strong>Try other layouts:</strong></p>
+        <a href="schedule-float.html" style="color: #667eea; margin: 0 1rem;">Float Version</a> |
+        <a href="schedule-flexbox.html" style="color: #667eea; margin: 0 1rem;">Flexbox Version</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">← Back to Home</a></p>
+    <p>&copy; 2025 Fuad Abbaszada</p>
+  </footer>
+</body>
+</html>
