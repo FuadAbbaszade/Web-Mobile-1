@@ -1,220 +1,170 @@
-# Personal Website - Capstone Project 2 (+CSS)
+# My Personal Website
 
-**Author:** Fuad Abbaszada  
-**Project:** Personal Portfolio Website with Advanced CSS Styling and Layouts
+**By Fuad Abbaszada**
 
----
-
-## 🎯 Project Purpose
-
-This is a personal portfolio website created as part of a web development course. The website serves multiple purposes:
-- Showcase my educational background and skills
-- Display my weekly schedule and activities
-- Provide contact information and interactive forms
-- Demonstrate various CSS layout techniques and responsive design
-- Practice modern web development technologies including Bootstrap
+This is my personal website that I built for my web development class. It's basically an online portfolio where I can show my education, schedule, and some photos. The main goal of this project was to learn CSS styling and different layout techniques.
 
 ---
 
-## 📋 What I Have Done
+## What This Website Is About
 
-### Part 1: CSS Styling
-- ✅ Created a unified external stylesheet (`style.css`) connected to all pages
-- ✅ Applied consistent background gradient and typography using Google Font (Poppins)
-- ✅ Centered body content at 90% browser width
-- ✅ Styled horizontal rules with dotted borders and centered alignment
-- ✅ Created circular profile picture (200px) with hover effect that scales to 220px
-- ✅ Applied comprehensive table styling with hover effects
-- ✅ Styled lists with custom bullets and hover animations
-- ✅ Enhanced form elements with focus states and transitions
-- ✅ Used pseudo-classes (`:hover`, `:focus`, `:nth-child`)
-- ✅ Used pseudo-elements (`::before`, `::after`) for decorative elements
-
-### Part 2: CSS Layouts
-I implemented **Option A** - created three versions of the Weekly Schedule page:
-- **Float + Position Layout** (`schedule-float.html` + `layout-float.css`)
-  - Uses floated columns with clearfix
-  - Demonstrates traditional CSS layout techniques
-- **Flexbox Layout** (`schedule-flexbox.html` + `layout-flexbox.css`)
-  - Uses flexible box model for responsive columns
-  - Shows modern single-dimension layout approach
-- **Grid Layout** (`schedule-grid.html` + `layout-grid.css`)
-  - Uses CSS Grid for precise 2D layout control
-  - Demonstrates the most modern layout technique
-
-### Part 3: Unified Navigation
-- ✅ Created sticky navigation bar that appears on all pages
-- ✅ Implemented hover effects with smooth transitions
-- ✅ Added active page styling that's visually distinct
-- ✅ Made navigation responsive for mobile devices
-
-### Part 4: Gallery & Responsiveness
-- ✅ Created photo gallery page with 6 images
-- ✅ Implemented responsive design with media queries:
-  - Desktop: 3 images per row (CSS Grid)
-  - Mobile: 1 image per row
-- ✅ Added hover effects with scale transformations
-
-### Part 5: Bootstrap Integration
-- ✅ Created Bootstrap version of homepage (`index-bootstrap.html`)
-- ✅ Used Bootstrap CDN for CSS and JS
-- ✅ Implemented Bootstrap components:
-  - Responsive navbar with hamburger menu
-  - Grid system (rows and columns)
-  - Cards for content organization
-  - Buttons with various styles
-  - Alert component
-  - List groups
-- ✅ Used Bootstrap utility classes (spacing, colors, text alignment)
+I made this website to practice what we've been learning in class. It has:
+- Info about my education at ADA University
+- My weekly schedule (spoiler: lots of ML training and video games)
+- A contact form so people can reach me
+- A photo gallery
+- Some different layout examples using Float, Flexbox, and Grid
 
 ---
 
-## 📚 What I Learned
+## What I Actually Did
 
-### CSS Fundamentals
-- Deep understanding of the CSS box model
-- Mastery of selectors, pseudo-classes, and pseudo-elements
-- How to create smooth transitions and hover effects
-- Importance of semantic HTML for better styling
+### The CSS Styling Part
 
-### Layout Techniques
-**Float Layout:**
-- Traditional but powerful for simple layouts
-- Requires clearfix to prevent layout issues
-- Less flexible than modern alternatives
+First, I created a main stylesheet called `style.css` and linked it to all my pages. I used the Poppins font from Google Fonts because it looks clean and modern.
 
-**Flexbox:**
-- Excellent for one-dimensional layouts (rows OR columns)
-- Very intuitive for centering and spacing
-- Great browser support
-- Perfect for navigation bars and card layouts
+For the design, I went with a purple gradient background (I think it looks pretty cool). The body is centered and takes up 90% of the browser width so it's not too stretched on big screens.
 
-**CSS Grid:**
-- Best for two-dimensional layouts (rows AND columns)
-- Most powerful and flexible layout system
-- Reduces need for nested containers
-- Ideal for complex page layouts
+Some specific things I did:
+- Made my profile picture circular (200px normally, 220px when you hover over it - I added a little rotation effect too)
+- Styled the horizontal lines to be dotted and centered
+- Made the tables look way better with hover effects
+- Customized the lists with a little arrow icon before each item
+- Styled all the form inputs with focus effects (they turn purple when you click on them)
+
+I also used some CSS pseudo-classes like `:hover` and `:focus`, and pseudo-elements like `::before` and `::after` to add those little decorative touches.
+
+### The Layout Experiments
+
+This part was honestly the most interesting. I had to make three different versions of my schedule page using three different CSS techniques:
+
+**Float Layout** - This is the old-school way of doing layouts. It works but you have to be careful with the clearfix stuff or everything breaks. I floated the columns side by side.
+
+**Flexbox Layout** - This one was much easier to work with. It's really good for layouts that go in one direction (either rows or columns). The schedule columns flex and resize nicely.
+
+**Grid Layout** - This is the newest method and probably the most powerful. You can control both rows and columns at the same time. It made the schedule layout really precise.
+
+Honestly, Grid was my favorite but Flexbox is also super useful for simpler stuff.
+
+### Navigation Bar
+
+I made a navigation bar that sticks to the top when you scroll down. It has hover effects so the links light up when you mouse over them. The current page you're on is highlighted in a different color so you know where you are.
+
+### Photo Gallery
+
+Added a gallery page with 6 photos. On desktop, they show up 3 per row, but on mobile phones they stack vertically (1 per row). I used media queries to make this responsive - basically the layout changes when the screen gets smaller than 768px.
+
+### Bootstrap Version
+
+For the Bootstrap part, I recreated my homepage using Bootstrap 5. I used their navbar, cards, buttons, and grid system. 
+
+**What was easier with Bootstrap:**
+- You don't have to write as much custom CSS
+- The grid system works right out of the box
+- Everything is already responsive
+- The components look professional without much effort
+
+**What was harder:**
+- Sometimes you want to style something differently but Bootstrap has its own way
+- The file size is bigger compared to just writing minimal CSS
+- You have to learn all their class names
+- Sometimes I wanted more control but the framework was limiting
+
+Overall Bootstrap is good for quick projects, but I actually enjoyed writing custom CSS more because I had complete control.
+
+---
+
+## What I Learned
+
+### CSS Stuff
+
+I got way better at understanding how CSS actually works. Before this project, I didn't really get the difference between Flexbox and Grid, but now I know when to use each one. 
+
+Float layouts are kind of outdated but it's good to know how they work since you might see them in older code. Flexbox is amazing for navigation bars and card layouts. Grid is perfect when you need precise control over rows AND columns.
 
 ### Responsive Design
-- How to use media queries effectively
-- Mobile-first vs desktop-first approaches
-- Importance of testing on different screen sizes
-- How to make images and containers fluid
 
-### Bootstrap Framework
-**What Bootstrap Made Easier:**
-- Rapid prototyping with pre-built components
-- Consistent cross-browser styling
-- Built-in responsive grid system
-- Professional-looking UI without custom CSS
-- Accessibility features built-in
+I learned how to use media queries properly. The main breakpoint I used was 768px - that's typically where you switch from desktop to mobile view. Making the site look good on both desktop and phones was harder than I expected.
 
-**What Was Harder/More Restrictive:**
-- Less control over exact styling details
-- Need to override Bootstrap styles for customization
-- Larger file size compared to minimal custom CSS
-- Learning Bootstrap class naming conventions
-- Sometimes fighting against framework defaults
+### The Bootstrap Experience
+
+Bootstrap definitely speeds things up. You can build a decent-looking website pretty fast. But the tradeoff is you lose some flexibility. For a real personal project, I'd probably use custom CSS. For a quick prototype or client work where you need fast results, Bootstrap makes sense.
 
 ---
 
-## 🗂️ Project Structure
+## Files in This Project
 
 ```
 project/
-│
-├── index.html                 # Main homepage (custom CSS)
-├── index-bootstrap.html       # Bootstrap version of homepage
-├── education.html             # Education page with table
-├── schedule.html              # Original schedule page
-├── schedule-float.html        # Float layout version
-├── schedule-flexbox.html      # Flexbox layout version
-├── schedule-grid.html         # Grid layout version
-├── gallery.html               # Photo gallery
-├── contact.html               # Contact form
-├── questionnaire.html         # Questionnaire form
-│
-├── style.css                  # Main stylesheet
-├── layout-float.css           # Float layout specific styles
-├── layout-flexbox.css         # Flexbox layout specific styles
-├── layout-grid.css            # Grid layout specific styles
-│
-├── images/                    # Image assets
-│   ├── photo_2025-09-27_20-08-14.jpg
-│   └── football.jpeg
-│
-└── README.md                  # This file
+├── index.html                 (main homepage)
+├── index-bootstrap.html       (Bootstrap version of homepage)
+├── education.html             
+├── schedule.html              
+├── schedule-float.html        (Float layout demo)
+├── schedule-flexbox.html      (Flexbox layout demo)
+├── schedule-grid.html         (Grid layout demo)
+├── gallery.html               
+├── contact.html               
+├── questionnaire.html         
+├── style.css                  (main styles)
+├── layout-float.css           
+├── layout-flexbox.css         
+├── layout-grid.css            
+└── images/                    (my photos)
 ```
 
 ---
 
-## 🚀 Technologies Used
+## Technologies I Used
 
-- **HTML5** - Semantic markup
-- **CSS3** - Advanced styling and animations
-  - Flexbox
-  - Grid
-  - Transitions & Transforms
-  - Media Queries
-- **Bootstrap 5** - Component framework
-- **Google Fonts** - Poppins font family
+- HTML5
+- CSS3 (Flexbox, Grid, transitions, media queries)
+- Bootstrap 5
+- Google Fonts (Poppins)
 
 ---
 
-## 🌐 Deployment
+## How to View It
 
-This website is deployed using **GitHub Pages** and can be accessed at:
-[Live Website Link]
+The site is hosted on GitHub Pages. You can check it out at: [will add link here]
 
-To deploy your own version:
-1. Push all files to a GitHub repository
-2. Go to repository Settings → Pages
-3. Select the main branch as source
-4. Your site will be live at `https://[username].github.io/[repo-name]`
-
----
-
-## 📱 Responsive Breakpoints
-
-- **Desktop:** 769px and above (3-column gallery, full navigation)
-- **Mobile:** 768px and below (1-column gallery, stacked navigation)
+If you want to deploy your own:
+1. Push everything to a GitHub repo
+2. Go to Settings > Pages
+3. Choose your main branch
+4. GitHub will give you a link to your live site
 
 ---
 
-## 🎨 Design Decisions
+## Design Choices I Made
 
-- **Color Scheme:** Purple gradient (667eea to 764ba2) for modern, professional look
-- **Typography:** Poppins font for clean, contemporary appearance
-- **Spacing:** Consistent padding and margins for visual harmony
-- **Animations:** Subtle hover effects for better user experience
-- **Navigation:** Sticky positioning for easy access while scrolling
+I went with a purple gradient (from #667eea to #764ba2) because I wanted something modern but not too flashy. Used Poppins font throughout because it's clean and readable. Added subtle hover effects and animations to make things feel more interactive.
+
+The navigation sticks to the top because I hate losing the menu when scrolling down on long pages.
 
 ---
 
-## 🔄 Future Improvements
+## Things I Want to Add Later
 
-- Add dark mode toggle
-- Implement more interactive JavaScript features
-- Create additional pages (projects portfolio, blog)
-- Add loading animations
-- Integrate a backend for form submissions
-- Add more accessibility features (ARIA labels, keyboard navigation)
+- A dark mode toggle (everyone loves dark mode)
+- More JavaScript interactions
+- Maybe a projects section to show my coding work
+- Better animations
+- Actual form submission that works (right now it just uses mailto which is pretty basic)
 
 ---
 
-## 🤝 Feedback & Improvements
+## Final Thoughts
 
-This project is continuously being improved based on feedback. Feel free to suggest improvements or report issues!
+This project took a while but I learned a lot. The hardest part was getting all three layout versions to look different and work properly. Debugging CSS can be annoying but using browser dev tools (F12) helped a ton.
+
+Overall pretty happy with how it turned out. It's not perfect but it shows what I learned in the course.
+
+---
 
 **Contact:** fuadabbaszade600@gmail.com  
 **GitHub:** [FuadAbbaszade](https://github.com/FuadAbbaszade)
 
 ---
 
-## 📝 License
-
-This project is created for educational purposes as part of a web development course.
-
----
-
-*Last Updated: October 2025*
+*Last updated: October 2025*
